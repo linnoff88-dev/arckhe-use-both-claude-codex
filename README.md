@@ -8,7 +8,7 @@
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
-[![Use Both](guia/assets/banner.jpg)](https://inematds.github.io/use-both-claude-codex/guia/)
+[![Use Both](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)
 
 **Planeje com um. Desafie com o outro. Mantenha o projeto andando.**
 
@@ -16,13 +16,13 @@ Kit gratuito para usar Claude e Codex juntos: seis fluxos, prompts prontos, temp
 
 ## ê°Å¸ââ Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/use-both-claude-codex/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-/guia/**
 
 ## Origem e licenêÂ§a
 
 Este repositêÂ³rio espelha o kit **Use Both: Claude + Codex Workflow Kit v1.0.0**, de Prompt Advisers (Mark Kashef), publicado sob licenêÂ§a MIT em
 [earlyaidopters/gumroad-resources](https://github.com/earlyaidopters/gumroad-resources/tree/main/resources/use-both-claude-codex-workflow-kit) (commit `860b383`, baixado em 27/09/2026).
-O INEMA acrescentou o guia trilêÂ­ngue (`guia/`), a capa (`capa/`) e os READMEs em PT e ES. Os documentos do kit (`GUIDE.md`, `PROMPTS.md`, `START-HERE.md`, `docs/`, `skills/`, `templates/`) estêÂ£o no original em **inglêÂªs**. Veja [LICENSE](LICENSE) e [ASSET-NOTICE.md](ASSET-NOTICE.md).
+O ARCKHÉ acrescentou o guia trilêÂ­ngue (`guia/`), a capa (`capa/`) e os READMEs em PT e ES. Os documentos do kit (`GUIDE.md`, `PROMPTS.md`, `START-HERE.md`, `docs/`, `skills/`, `templates/`) estêÂ£o no original em **inglêÂªs**. Veja [LICENSE](LICENSE) e [ASSET-NOTICE.md](ASSET-NOTICE.md).
 
 ## Os seis nêÂ­veis
 
@@ -50,11 +50,11 @@ No Claude Code: `/handoff` no fim da sessêÂ£o e `/prime` na prêÂ³xima.
 
 Resumo do vêÂ­deo "Use Both" e o que ele acrescenta ao kit (conexêÂ£o por CLI, custo do `/goal`, imagem pela assinatura do Codex, onde seguimos o kit e nêÂ£o o vêÂ­deo): [docs/RESUMO-VIDEO.md](docs/RESUMO-VIDEO.md).
 
-## Relacionados no INEMA
+## Relacionados no ARCKHÉ
 
-- [agente-claude-codex](https://inematds.github.io/agente-claude-codex/guia/): migrar do Claude para o Codex ou ficar agnêÂ³stico
-- [Curso Claude ê¢â â Codex](https://inematds.github.io/curso-claude-codex/)
-- [êÂrea Codex + Claude no INEMA Eventos](https://eventos.inema.pro/claude-codex/)
+- [agente-claude-codex](https://linnoff88-dev.github.io/arckhe-/guia/): migrar do Claude para o Codex ou ficar agnêÂ³stico
+- [Curso Claude ê¢â â Codex](https://linnoff88-dev.github.io/arckhe-/)
+- [êÂrea Codex + Claude no ARCKHÉ Eventos](https://eventos.ARCKHÉ.pro/claude-codex/)
 
 Material educacional independente, sem vêÂ­nculo com a OpenAI nem com a Anthropic.
 

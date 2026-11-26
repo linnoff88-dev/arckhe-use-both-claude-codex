@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Use Both — Claude + Codex: one plans, the other challenges</title>
 <meta name="description" content="English guide to the Use Both kit (MIT): six workflows for working with Claude and Codex together, ready-made prompts, templates and the handoff and prime skills to switch assistants without re-explaining the project.">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/use-both-claude-codex/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/use-both-claude-codex/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/use-both-claude-codex/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -39,8 +39,8 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .inema:hover{filter:brightness(1.15)}
+  nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .ARCKHÉ:hover{filter:brightness(1.15)}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro:hover{filter:brightness(1.15)}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
@@ -110,9 +110,9 @@
   <a class="brand" href="#top"><span class="emoji">🤝</span> Use Both</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a class="ARCKHÉ" href="https://ARCKHÉ AI" target="_blank" rel="noopener">ARCKHÉ AI</a>
     <span class="sep">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://ARCKHÉ.pro" target="_blank" rel="noopener">PRO</a>
   </span>
   <div class="links">
     <a class="sec" href="#oque">What it is</a>
@@ -123,7 +123,7 @@
     <a class="sec" href="#roadmap">Related</a>
     <span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">🌙</button>
-    <a class="btn" href="https://github.com/inematds/use-both-claude-codex" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/use-both-claude-codex" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -136,7 +136,7 @@
       <p class="lead">Six workflows for using Claude and Codex together, ready-made prompts and two skills (handoff and prime) to switch assistants without re-explaining the project.</p>
       <div class="cta">
         <a class="btn" href="#guia">Start the guide</a>
-        <a class="btn ghost" href="https://github.com/inematds/use-both-claude-codex" target="_blank" rel="noopener">View on GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/use-both-claude-codex" target="_blank" rel="noopener">View on GitHub</a>
       </div>
     </div>
     <figure><img src="../assets/banner.jpg" alt="The Claude and Codex mascots high-fiving under the title USE BOTH"></figure>
@@ -146,7 +146,7 @@
 <section id="oque"><div class="wrap">
   <span class="chip">What it is</span>
   <h2>Don't pick one assistant for everything.</h2>
-  <p class="sub">A free kit by Prompt Advisers (Mark Kashef), MIT license, that accompanies the "Use Both" video. Here it is mirrored by INEMA with this guide in English, Portuguese and Spanish.</p>
+  <p class="sub">A free kit by Prompt Advisers (Mark Kashef), MIT license, that accompanies the "Use Both" video. Here it is mirrored by ARCKHÉ with this guide in English, Portuguese and Spanish.</p>
   <div class="grid g3">
     <div class="card"><h3>🤝 Two pairs of eyes</h3><p>One assistant writes the plan or the code; the other critiques the same artifact, read-only. Two rounds at most. Agreement is not proof: the tests decide.</p></div>
     <div class="card"><h3>📋 Prompts and templates</h3><p>Nine ready-made prompts (plan, review, image, computer use, goal, continuity) and templates for brief, plan, review and handoff.</p></div>
@@ -215,8 +215,8 @@
 
   <div class="step"><div class="b">1</div><div>
     <h3>Download the kit</h3>
-    <p>Clone the INEMA mirror and run the bundled tests (installer and example).</p>
-<pre><span class="k">git clone</span> <span class="s">https://github.com/inematds/use-both-claude-codex.git</span>
+    <p>Clone the ARCKHÉ mirror and run the bundled tests (installer and example).</p>
+<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/use-both-claude-codex.git</span>
 <span class="k">cd</span> use-both-claude-codex
 <span class="k">python3</span> -m unittest discover -s tests -v      <span class="c"># 9 installer tests</span>
 <span class="k">python3</span> examples/task-board/test_task_board.py  <span class="c"># fictional example</span></pre>
@@ -314,21 +314,21 @@ upload, purchase, publish, or modify anything until I choose the next step.</pre
 </div></section>
 
 <section id="roadmap"><div class="wrap">
-  <span class="chip">Related at INEMA</span>
+  <span class="chip">Related at ARCKHÉ</span>
   <h2>Where this fits.</h2>
   <p class="sub">Use Both teaches you to use the two together. These projects cover migrating, staying model-independent and automating the debate.</p>
-  <div class="phase"><div class="tag">Kit</div><div class="d"><strong><a href="https://inematds.github.io/agente-claude-codex/guia/">agente-claude-codex</a></strong><span>Migrate from Claude Code to Codex or stay agnostic: audit, AGENTS.md, portable core, synced skills and a readback test.</span></div></div>
-  <div class="phase"><div class="tag">Course</div><div class="d"><strong><a href="https://inematds.github.io/curso-claude-codex/">Claude → Codex — Migrate or stay agnostic</a></strong><span>3 tracks and 18 modules on the model-independent workspace.</span></div></div>
-  <div class="phase"><div class="tag">Course</div><div class="d"><strong><a href="https://inematds.github.io/iclaudex/">iClaudeX</a></strong><span>Planning with Claude + Codex in the terminal: level 1 automated in a loop.</span></div></div>
-  <div class="phase"><div class="tag">Hub</div><div class="d"><strong><a href="https://eventos.inema.pro/claude-codex/">Codex + Claude at INEMA Eventos</a></strong><span>All the courses and projects about Claude and Codex gathered on one page.</span></div></div>
+  <div class="phase"><div class="tag">Kit</div><div class="d"><strong><a href="https://linnoff88-dev.github.io/arckhe-/guia/">agente-claude-codex</a></strong><span>Migrate from Claude Code to Codex or stay agnostic: audit, AGENTS.md, portable core, synced skills and a readback test.</span></div></div>
+  <div class="phase"><div class="tag">Course</div><div class="d"><strong><a href="https://linnoff88-dev.github.io/arckhe-/">Claude → Codex — Migrate or stay agnostic</a></strong><span>3 tracks and 18 modules on the model-independent workspace.</span></div></div>
+  <div class="phase"><div class="tag">Course</div><div class="d"><strong><a href="https://linnoff88-dev.github.io/arckhe-/">iClaudeX</a></strong><span>Planning with Claude + Codex in the terminal: level 1 automated in a loop.</span></div></div>
+  <div class="phase"><div class="tag">Hub</div><div class="d"><strong><a href="https://eventos.ARCKHÉ.pro/claude-codex/">Codex + Claude at ARCKHÉ Eventos</a></strong><span>All the courses and projects about Claude and Codex gathered on one page.</span></div></div>
 </div></section>
 
 <footer>
   <div class="wrap">
     <div class="pill">Markdown</div><div class="pill">Python 3.9+</div><div class="pill">Claude Code · Codex</div>
     <p style="margin-top:18px">Use Both · original kit by Prompt Advisers (Mark Kashef), MIT license, mirrored with a guide in English, Portuguese and Spanish ·
-      <a href="https://github.com/inematds/use-both-claude-codex">inematds/use-both-claude-codex</a> ·
-      <a href="https://inema.club">INEMA.CLUB</a></p>
+      <a href="https://github.com/linnoff88-dev/use-both-claude-codex">linnoff88-dev/use-both-claude-codex</a> ·
+      <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
     <p style="font-size:.8rem">Independent educational material, not affiliated with OpenAI or Anthropic. Names and marks belong to their owners.</p>
   </div>
 </footer>

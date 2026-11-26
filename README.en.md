@@ -2,15 +2,15 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Use Both](guia/assets/banner.jpg)](https://inematds.github.io/use-both-claude-codex/guia/en/)
+[![Use Both](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
 
 ## 📖 Usage guide
 
-Full guide (landing + step by step): **https://inematds.github.io/use-both-claude-codex/guia/en/**
+Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
 
-> INEMA mirror of the original kit by Prompt Advisers (Mark Kashef), MIT license, from
+> ARCKHÉ mirror of the original kit by Prompt Advisers (Mark Kashef), MIT license, from
 > [earlyaidopters/gumroad-resources](https://github.com/earlyaidopters/gumroad-resources/tree/main/resources/use-both-claude-codex-workflow-kit)
-> (commit `860b383`, downloaded 2026-09-27). INEMA added the trilingual guide (`guia/`), the cover (`capa/`) and the PT/ES READMEs; everything else is unchanged.
+> (commit `860b383`, downloaded 2026-09-27). ARCKHÉ added the trilingual guide (`guia/`), the cover (`capa/`) and the PT/ES READMEs; everything else is unchanged.
 
 **Plan with one. Challenge it with the other. Keep the project moving.**
 

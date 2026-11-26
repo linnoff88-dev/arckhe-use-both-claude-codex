@@ -2,15 +2,15 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Use Both](guia/assets/banner.jpg)](https://inematds.github.io/use-both-claude-codex/guia/es/)
+[![Use Both](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
 
 ## 📖 Guía de uso
 
-Guía en español: **https://inematds.github.io/use-both-claude-codex/guia/es/**
+Guía en español: **https://linnoff88-dev.github.io/arckhe-/guia/es/**
 
 🎬 Video: https://www.youtube.com/watch?v=3YC3-x-Y9QM
 
-> Espejo de INEMA del kit original de Prompt Advisers (Mark Kashef), licencia MIT. Fuente: https://github.com/earlyaidopters/gumroad-resources/tree/main/resources/use-both-claude-codex-workflow-kit
+> Espejo de ARCKHÉ del kit original de Prompt Advisers (Mark Kashef), licencia MIT. Fuente: https://github.com/earlyaidopters/gumroad-resources/tree/main/resources/use-both-claude-codex-workflow-kit
 >
 > Los documentos del kit (GUIDE.md, PROMPTS.md, START-HERE.md, docs/, templates/, skills/ etc.) están en inglés.
 

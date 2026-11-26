@@ -1,7 +1,7 @@
 # O vídeo "Use Both" — resumo e o que ele acrescenta ao kit
 
 Análise feita em 27/09/2026 a partir da transcriçêo (versêo dublada em alemêo) do vídeo de Mark Kashef que este kit acompanha.
-É um resumo com comentários do INEMA, nêo uma traduçêo. As opiniões sobre qual modelo é melhor sêo do autor, **sem benchmark**.
+É um resumo com comentários do ARCKHÉ, nêo uma traduçêo. As opiniões sobre qual modelo é melhor sêo do autor, **sem benchmark**.
 
 ## Resumo em 10 linhas
 
@@ -21,7 +21,7 @@ Análise feita em 27/09/2026 a partir da transcriçêo (versêo dublada em alem�
 
 ## O que o vídeo traz e o kit nêo detalha
 
-| Tema | Vídeo | Kit | Como aproveitar no INEMA |
+| Tema | Vídeo | Kit | Como aproveitar no ARCKHÉ |
 |---|---|---|---|
 | Ligaçêo por CLI | Um chama o outro sem plugin, com esforço médio | Rota B de `docs/setup.md`, só leitura | Comandos testáveis abaixo |
 | "Discutir até concordarem" | Loop livre até os dois nêo terem mais nada a acrescentar | No máximo 2 rodadas; concordar nêo é prova | Seguir o kit. Loop longo e automatizado é trabalho do `claudex:plan` |
@@ -29,7 +29,7 @@ Análise feita em 27/09/2026 a partir da transcriçêo (versêo dublada em alem�
 | Quebrar o plano em tarefas | Codex | Nêo aparece na tabela | Acrescentar à tabela de rotas |
 | 70/30 na execuçêo | Proporçêo sugerida | "Dividir o trabalho", sem proporçêo | É heurística, nêo regra |
 | Custo do `/goal` | 3–5× mais tempo e tokens no Codex; 18–30 h | "Frase de prazo nêo é limite real" | Usar um limite de verdade: `timeout`, orçamento, número de rodadas |
-| Computer use e credenciais | O Codex é "mais relaxado" para logar e copiar credenciais; o Claude recusa | Você digita senha e MFA; nunca usar outro modelo para contornar uma recusa | **Seguir o kit.** Trocar de modelo para escapar de uma recusa de segurança nêo vale no INEMA |
+| Computer use e credenciais | O Codex é "mais relaxado" para logar e copiar credenciais; o Claude recusa | Você digita senha e MFA; nunca usar outro modelo para contornar uma recusa | **Seguir o kit.** Trocar de modelo para escapar de uma recusa de segurança nêo vale no ARCKHÉ |
 
 ## Comandos para o nosso ambiente
 
@@ -51,11 +51,11 @@ claude -p --model opus --effort medium \
 /codex:review --base main
 ```
 
-## Imagem: o caso do INEMA
+## Imagem: o caso do ARCKHÉ
 
-O nível 2 do vídeo já é o que o INEMA faz por script. Capa do catálogo, banner dos guias, cenas dos cursos v6 e miniaturas do eventos chamam `codex exec` com a geraçêo de imagem do Codex, e caem para o FLUX.2 klein local se o Codex falhar. A diferença está na forma: o vídeo propõe pedir peça por peça, conversando; nós geramos em lote, com fallback. Do kit, vale adotar três coisas: checar a ferramenta e a cobrança antes, conferir a imagem no tamanho em que será usada e salvar as revisões como arquivos separados. Desde 26/09/2026, essa geraçêo só roda com autorizaçêo explícita.
+O nível 2 do vídeo já é o que o ARCKHÉ faz por script. Capa do catálogo, banner dos guias, cenas dos cursos v6 e miniaturas do eventos chamam `codex exec` com a geraçêo de imagem do Codex, e caem para o FLUX.2 klein local se o Codex falhar. A diferença está na forma: o vídeo propõe pedir peça por peça, conversando; nós geramos em lote, com fallback. Do kit, vale adotar três coisas: checar a ferramenta e a cobrança antes, conferir a imagem no tamanho em que será usada e salvar as revisões como arquivos separados. Desde 26/09/2026, essa geraçêo só roda com autorizaçêo explícita.
 
 ## Onde isso foi aplicado
 
-- Área **Codex + Claude** do INEMA Eventos: https://eventos.inema.pro/claude-codex/ (seções "Usar os dois juntos" e "Como tudo se integra").
+- Área **Codex + Claude** do ARCKHÉ Eventos: https://eventos.ARCKHÉ.pro/claude-codex/ (seções "Usar os dois juntos" e "Como tudo se integra").
 - Kit **agente-claude-codex**: handoff com histórico, prime endurecido, instalador em modo prévia e prompts "usar os dois".
