@@ -2,11 +2,11 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Use Both](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+[![Use Both](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-use-both-claude-codex/guia/es/)
 
 ## 📖 Guía de uso
 
-Guía en español: **https://linnoff88-dev.github.io/arckhe-/guia/es/**
+Guía en español: **https://linnoff88-dev.github.io/arckhe-use-both-claude-codex/guia/es/**
 
 🎬 Video: https://www.youtube.com/watch?v=3YC3-x-Y9QM
 

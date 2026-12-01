@@ -1,25 +1,26 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Use Both — Claude + Codex: uno planifica, el otro desafía</title>
 <meta name="description" content="Guía en español del kit Use Both (MIT): seis flujos para trabajar con Claude y Codex juntos, prompts listos, plantillas y las skills handoff y prime para cambiar de asistente sin volver a explicar el proyecto.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-use-both-claude-codex/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-use-both-claude-codex/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-use-both-claude-codex/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -50,7 +51,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -80,7 +81,7 @@
   pre{background:#0a0a0e;border:1px solid var(--line);border-radius:12px;padding:16px 18px;overflow:auto;font-size:.86rem;line-height:1.6;color:#d6d6e0}
   pre .c{color:#6f6f7c} pre .k{color:var(--amb2)} pre .s{color:#9ece6a}
   .step{display:grid;grid-template-columns:46px 1fr;gap:16px;margin-bottom:26px}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .step > div{min-width:0}
@@ -123,7 +124,7 @@
     <a class="sec" href="#roadmap">Relacionados</a>
     <span class="lang"><a href="../">PT</a><a href="../en/">EN</a><a class="on" href="./">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/use-both-claude-codex" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-use-both-claude-codex" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -136,10 +137,10 @@
       <p class="lead">Seis flujos para usar Claude y Codex juntos, prompts listos y dos skills (handoff y prime) para cambiar de asistente sin volver a explicar el proyecto.</p>
       <div class="cta">
         <a class="btn" href="#guia">Empezar la guía</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/use-both-claude-codex" target="_blank" rel="noopener">Ver en GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-use-both-claude-codex" target="_blank" rel="noopener">Ver en GitHub</a>
       </div>
     </div>
-    <figure><img src="../assets/banner.jpg" alt="Las mascotas de Claude y de Codex chocando las manos bajo el título USE BOTH"></figure>
+    <figure><img src="../../capa/capa.png" alt="Las mascotas de Claude y de Codex chocando las manos bajo el título USE BOTH"></figure>
   </div>
 </header>
 
@@ -147,7 +148,7 @@
   <span class="chip">Video</span>
   <h2>Míralo en video</h2>
   <p class="sub">El proyecto explicado en pocos minutos.</p>
-  <div style="position:relative;padding-top:56.25%;border-radius:16px;overflow:hidden;border:1px solid var(--line,#272730)"><iframe src="https://www.youtube.com/embed/3YC3-x-Y9QM" title="Míralo en video" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen></iframe></div>
+  <div style="position:relative;padding-top:56.25%;border-radius:16px;overflow:hidden;border:1px solid var(--line,#26263a)"><iframe src="https://www.youtube.com/embed/3YC3-x-Y9QM" title="Míralo en video" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen></iframe></div>
 </div></section>
 
 
@@ -224,7 +225,7 @@
   <div class="step"><div class="b">1</div><div>
     <h3>Descarga el kit</h3>
     <p>Clona el espejo de ARCKHÉ y ejecuta los tests que vienen incluidos (instalador y ejemplo).</p>
-<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/use-both-claude-codex.git</span>
+<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/arckhe-use-both-claude-codex.git</span>
 <span class="k">cd</span> use-both-claude-codex
 <span class="k">python3</span> -m unittest discover -s tests -v      <span class="c"># 9 tests del instalador</span>
 <span class="k">python3</span> examples/task-board/test_task_board.py  <span class="c"># ejemplo ficticio</span></pre>
@@ -325,9 +326,9 @@ instales, envíes, compres, publiques ni modifiques nada hasta que yo elija.</pr
   <span class="chip">Relacionados en ARCKHÉ</span>
   <h2>Dónde encaja esto.</h2>
   <p class="sub">Use Both enseña a usar los dos juntos. Estos proyectos cubren migrar, ser independiente del modelo y automatizar el debate.</p>
-  <div class="phase"><div class="tag">Kit</div><div class="d"><strong><a href="https://linnoff88-dev.github.io/arckhe-/guia/">agente-claude-codex</a></strong><span>Migrar de Claude Code a Codex o mantenerse agnóstico: auditoría, AGENTS.md, núcleo portátil, skills sincronizadas y prueba de readback.</span></div></div>
-  <div class="phase"><div class="tag">Curso</div><div class="d"><strong><a href="https://linnoff88-dev.github.io/arckhe-/">Claude → Codex — Migra o mantente agnóstico</a></strong><span>3 rutas y 18 módulos sobre el workspace independiente del modelo.</span></div></div>
-  <div class="phase"><div class="tag">Curso</div><div class="d"><strong><a href="https://linnoff88-dev.github.io/arckhe-/">iClaudeX</a></strong><span>Planificación con Claude + Codex en la terminal: el nivel 1 automatizado en bucle.</span></div></div>
+  <div class="phase"><div class="tag">Kit</div><div class="d"><strong><a href="https://linnoff88-dev.github.io/arckhe-use-both-claude-codex/guia/">agente-claude-codex</a></strong><span>Migrar de Claude Code a Codex o mantenerse agnóstico: auditoría, AGENTS.md, núcleo portátil, skills sincronizadas y prueba de readback.</span></div></div>
+  <div class="phase"><div class="tag">Curso</div><div class="d"><strong><a href="https://linnoff88-dev.github.io/arckhe-use-both-claude-codex/arckhe-/">Claude → Codex — Migra o mantente agnóstico</a></strong><span>3 rutas y 18 módulos sobre el workspace independiente del modelo.</span></div></div>
+  <div class="phase"><div class="tag">Curso</div><div class="d"><strong><a href="https://linnoff88-dev.github.io/arckhe-use-both-claude-codex/arckhe-/">iClaudeX</a></strong><span>Planificación con Claude + Codex en la terminal: el nivel 1 automatizado en bucle.</span></div></div>
   <div class="phase"><div class="tag">Área</div><div class="d"><strong><a href="https://eventos.ARCKHÉ.pro/claude-codex/">Codex + Claude en ARCKHÉ Eventos</a></strong><span>Todos los cursos y proyectos sobre Claude y Codex reunidos en una página.</span></div></div>
 </div></section>
 
@@ -335,7 +336,7 @@ instales, envíes, compres, publiques ni modifiques nada hasta que yo elija.</pr
   <div class="wrap">
     <div class="pill">Markdown</div><div class="pill">Python 3.9+</div><div class="pill">Claude Code · Codex</div>
     <p style="margin-top:18px">Use Both · kit original de Prompt Advisers (Mark Kashef), licencia MIT, reflejado con guía en español, portugués e inglés ·
-      <a href="https://github.com/linnoff88-dev/use-both-claude-codex">linnoff88-dev/use-both-claude-codex</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-use-both-claude-codex">linnoff88-dev/use-both-claude-codex</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
     <p style="font-size:.8rem">Material educativo independiente, sin vínculo con OpenAI ni con Anthropic. Los nombres y marcas pertenecen a sus dueños.</p>
   </div>

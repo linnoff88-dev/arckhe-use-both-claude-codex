@@ -2,11 +2,11 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Use Both](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![Use Both](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-use-both-claude-codex/guia/en/)
 
 ## 📖 Usage guide
 
-Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-use-both-claude-codex/guia/en/**
 
 > ARCKHÉ mirror of the original kit by Prompt Advisers (Mark Kashef), MIT license, from
 > [earlyaidopters/gumroad-resources](https://github.com/earlyaidopters/gumroad-resources/tree/main/resources/use-both-claude-codex-workflow-kit)

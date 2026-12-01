@@ -1,66 +1,53 @@
-ï»¿# Use Both ê¢â¬â Claude + Codex Workflow Kit
+# Use Both — Claude + Codex Workflow Kit
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-
-**ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
-
-[![Use Both](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)
+[![Use Both](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-use-both-claude-codex/guia/)
 
 **Planeje com um. Desafie com o outro. Mantenha o projeto andando.**
 
 Kit gratuito para usar Claude e Codex juntos: seis fluxos, prompts prontos, templates, um guia em PDF e duas skills (`handoff` e `prime`) para trocar de assistente sem reexplicar o projeto.
 
-## ê°Å¸ââ Guia de uso
+## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-use-both-claude-codex/guia/**
 
-## Origem e licenêÂ§a
+## Origem e licença
 
-Este repositêÂ³rio espelha o kit **Use Both: Claude + Codex Workflow Kit v1.0.0**, de Prompt Advisers (Mark Kashef), publicado sob licenêÂ§a MIT em
+Este repositório espelha o kit **Use Both: Claude + Codex Workflow Kit v1.0.0**, de Prompt Advisers (Mark Kashef), publicado sob licença MIT em
 [earlyaidopters/gumroad-resources](https://github.com/earlyaidopters/gumroad-resources/tree/main/resources/use-both-claude-codex-workflow-kit) (commit `860b383`, baixado em 27/09/2026).
-O ARCKHÉ acrescentou o guia trilêÂ­ngue (`guia/`), a capa (`capa/`) e os READMEs em PT e ES. Os documentos do kit (`GUIDE.md`, `PROMPTS.md`, `START-HERE.md`, `docs/`, `skills/`, `templates/`) estêÂ£o no original em **inglêÂªs**. Veja [LICENSE](LICENSE) e [ASSET-NOTICE.md](ASSET-NOTICE.md).
+O ARCKHÉ AI acrescentou o guia trilíngue (`guia/`), a capa (`capa/`) e os READMEs em PT e ES. Os documentos do kit (`GUIDE.md`, `PROMPTS.md`, `START-HERE.md`, `docs/`, `skills/`, `templates/`) estão no original em **inglês**. Veja [LICENSE](LICENSE) e [ASSET-NOTICE.md](ASSET-NOTICE.md).
 
-## Os seis nêÂ­veis
+## Os seis níveis
 
-1. **Deixe discutirem:** um assistente escreve, o outro critica o mesmo artefato. No mêÂ¡ximo duas rodadas.
-2. **Gerar imagem:** sêÂ³ com a ferramenta disponêÂ­vel na sessêÂ£o e sabendo como ela cobra; o entregêÂ¡vel êÂ© o arquivo.
-3. **Dividir o trabalho:** um constrêÂ³i numa branch, o outro revisa o diff. Testes e sua aprovaêÂ§êÂ£o decidem.
-4. **Computer use supervisionado:** senha, pagamento e envios com consequêÂªncia ficam com vocêÂª.
-5. **Linha de chegada:** meta mensurêÂ¡vel e condiêÂ§êÂ£o de parada.
-6. **Handoff:** o estado vai para um arquivo portêÂ¡til, e o prêÂ³ximo assistente lêÂª e confere antes de continuar.
+1. **Deixe discutirem:** um assistente escreve, o outro critica o mesmo artefato. No máximo duas rodadas.
+2. **Gerar imagem:** só com a ferramenta disponível na sessão e sabendo como ela cobra; o entregável é o arquivo.
+3. **Dividir o trabalho:** um constrói numa branch, o outro revisa o diff. Testes e sua aprovação decidem.
+4. **Computer use supervisionado:** senha, pagamento e envios com consequência ficam com você.
+5. **Linha de chegada:** meta mensurável e condição de parada.
+6. **Handoff:** o estado vai para um arquivo portátil, e o próximo assistente lê e confere antes de continuar.
 
-## ComeêÂ§o rêÂ¡pido
+## Começo rápido
 
 ```bash
 python3 -m unittest discover -s tests -v
 python3 examples/task-board/test_task_board.py
 
-# prêÂ©via (nada muda) e depois aplicar num projeto seu
+# prévia (nada muda) e depois aplicar num projeto seu
 python3 scripts/install_skills.py --project /caminho/do/projeto --target both
 python3 scripts/install_skills.py --project /caminho/do/projeto --target both --apply
 ```
 
-No Claude Code: `/handoff` no fim da sessêÂ£o e `/prime` na prêÂ³xima. No Codex: `$handoff` e `$prime`.
+No Claude Code: `/handoff` no fim da sessão e `/prime` na próxima. No Codex: `$handoff` e `$prime`.
 
-## O vêÂ­deo
+## O vídeo
 
-Resumo do vêÂ­deo "Use Both" e o que ele acrescenta ao kit (conexêÂ£o por CLI, custo do `/goal`, imagem pela assinatura do Codex, onde seguimos o kit e nêÂ£o o vêÂ­deo): [docs/RESUMO-VIDEO.md](docs/RESUMO-VIDEO.md).
+Resumo do vídeo "Use Both" e o que ele acrescenta ao kit (conexão por CLI, custo do `/goal`, imagem pela assinatura do Codex, onde seguimos o kit e não o vídeo): [docs/RESUMO-VIDEO.md](docs/RESUMO-VIDEO.md).
 
-## Relacionados no ARCKHÉ
+## Relacionados no ARCKHÉ AI
 
-- [agente-claude-codex](https://linnoff88-dev.github.io/arckhe-/guia/): migrar do Claude para o Codex ou ficar agnêÂ³stico
-- [Curso Claude ê¢â â Codex](https://linnoff88-dev.github.io/arckhe-/)
-- [êÂrea Codex + Claude no ARCKHÉ Eventos](https://eventos.ARCKHÉ.pro/claude-codex/)
+- [agente-claude-codex](https://linnoff88-dev.github.io/arckhe-use-both-claude-codex/guia/): migrar do Claude para o Codex ou ficar agnóstico
+- [Curso Claude → Codex](https://linnoff88-dev.github.io/arckhe-use-both-claude-codex/curso-claude-codex/)
+- [Área Codex + Claude no ARCKHÉ AI Eventos](https://linnoff88-dev.github.io/arckhe-use-both-claude-codex/claude-codex/)
 
-Material educacional independente, sem vêÂ­nculo com a OpenAI nem com a Anthropic.
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+Material educacional independente, sem vínculo com a OpenAI nem com a Anthropic.
