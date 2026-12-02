@@ -57,5 +57,5 @@ O nível 2 do vídeo já é o que o ARCKHÉ faz por script. Capa do catálogo, b
 
 ## Onde isso foi aplicado
 
-- Área **Codex + Claude** do ARCKHÉ Eventos: https://eventos.ARCKHÉ.pro/claude-codex/ (seções "Usar os dois juntos" e "Como tudo se integra").
+- Área **Codex + Claude** do ARCKHÉ Eventos: https://eventos.ARCKHÉ AI/claude-codex/ (seções "Usar os dois juntos" e "Como tudo se integra").
 - Kit **agente-claude-codex**: handoff com histórico, prime endurecido, instalador em modo prévia e prompts "usar os dois".
