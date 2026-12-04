@@ -1,7 +1,7 @@
 # Use Both: Claude + Codex Workflow Kit
-📎 **File:** [`USE-BOTH-WORKFLOW-GUIDE.pdf`](files/USE-BOTH-WORKFLOW-GUIDE.pdf)
+📎 **File:** [`USE-BOTH-WORKFLOW-GUIDE.pdf`](https://linnoff88-dev.github.io/arckhe-use-both-claude-codex/)
 
-📎 **File:** [`claude-codex-workflow-kit-v1.0.0.zip`](files/claude-codex-workflow-kit-v1.0.0.zip)
+📎 **File:** [`claude-codex-workflow-kit-v1.0.0.zip`](https://linnoff88-dev.github.io/arckhe-use-both-claude-codex/)
 
 ## The editable kit on GitHub
 

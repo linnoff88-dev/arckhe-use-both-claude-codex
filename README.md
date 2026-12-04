@@ -47,7 +47,7 @@ Resumo do vídeo "Use Both" e o que ele acrescenta ao kit (conexão por CLI, cus
 ## Relacionados no ARCKHÉ AI
 
 - [agente-claude-codex](https://linnoff88-dev.github.io/arckhe-use-both-claude-codex/guia/): migrar do Claude para o Codex ou ficar agnóstico
-- [Curso Claude → Codex](https://linnoff88-dev.github.io/arckhe-use-both-claude-codex/curso-claude-codex/)
-- [Área Codex + Claude no ARCKHÉ AI Eventos](https://linnoff88-dev.github.io/arckhe-use-both-claude-codex/claude-codex/)
+- [Curso Claude → Codex](https://linnoff88-dev.github.io/arckhe-use-both-claude-codex/)
+- [Área Codex + Claude no ARCKHÉ AI Eventos](https://linnoff88-dev.github.io/arckhe-use-both-claude-codex/)
 
 Material educacional independente, sem vínculo com a OpenAI nem com a Anthropic.
